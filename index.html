@@ -4,27 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Леди Эрциния</title>
+
+    <!-- Подключение шрифта Alice -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+
     <style>
         :root {
-            --bg-color: #fafafa;
-            --text-color: #333333;
-            --button-bg: #ffffff;
-            --button-hover: #f0f0f0;
-            --border-color: #e0e0e0;
+            --text-color: #f3eefc;
+            --accent: #d9c8f5;
         }
 
+        * { box-sizing: border-box; }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Alice', serif; /* Базовый шрифт страницы тоже Alice */
             color: var(--text-color);
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            min-height: 100vh;
-            margin: 0;
-            padding: 20px;
-            box-sizing: border-box;
+            padding: 40px 20px;
+
+            background:
+                linear-gradient(rgba(28, 18, 48, 0.45), rgba(28, 18, 48, 0.65)),
+                url('./Duck-ai-image-2026-09-17-12-16.jpeg') center / cover no-repeat fixed;
         }
 
         .container {
@@ -39,22 +46,23 @@
             border-radius: 50%;
             object-fit: cover;
             margin-bottom: 24px;
-            border: 3px solid var(--border-color);
+            border: 3px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 0 30px rgba(180, 150, 230, 0.45);
         }
 
         h1 {
-            font-size: 1.6rem;
-            font-weight: 600;
+            font-size: 2.2rem;
+            font-weight: 400;
             margin: 0 0 8px 0;
-            color: var(--text-color);
+            letter-spacing: 1px;
         }
 
         .subtitle {
-            font-size: 1.15rem;
-            color: #555;
-            margin: 0 0 36px 0;
+            font-size: 1.2rem;
             font-style: italic;
-            line-height: 1.4;
+            color: var(--accent);
+            margin: 0 0 40px 0;
+            line-height: 1.5;
         }
 
         .links {
@@ -67,50 +75,52 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 16px 24px;
-            background-color: var(--button-bg);
-            color: var(--text-color);
+            padding: 18px 24px;
             text-decoration: none;
-            border-radius: 12px;
-            border: 1px solid var(--border-color);
-            font-weight: 500;
-            font-size: 1rem;
-            transition: all 0.2s ease;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            
+            /* Настройки шрифта для кнопок */
+            font-family: 'Alice', serif;
+            font-weight: 400;
+            font-size: 1.15rem; 
+            letter-spacing: 0.5px;
+            
+            color: var(--text-color);
+            background: rgba(255, 255, 255, 0.10);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 14px;
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            transition: all 0.25s ease;
         }
 
         .link-btn:hover {
-            background-color: var(--button-hover);
+            background: rgba(255, 255, 255, 0.22);
             transform: translateY(-2px);
-            box-shadow: 0 6px 12px rgba(0,0,0,0.06);
-            border-color: #ccc;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
         }
 
         .link-btn.telegram {
-            background-color: #e3f2fd;
-            border-color: #bbdefb;
-            color: #0d47a1;
+            background: rgba(120, 170, 255, 0.20);
+            border-color: rgba(160, 200, 255, 0.45);
         }
 
         .link-btn.telegram:hover {
-            background-color: #bbdefb;
+            background: rgba(120, 170, 255, 0.35);
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <!-- Убедитесь, что изображение e89b4d.jpg находится в папке files вашего репозитория -->
         <img src="./files/e89b4d.jpg" alt="Леди Эрциния" class="avatar">
-        
+
         <h1>Леди Эрциния</h1>
         <p class="subtitle">«Эрна Штерн. В тени предвечного огня»</p>
-        
+
         <div class="links">
-            <!-- ЗАМЕНИТЕ # НА РЕАЛЬНЫЕ ССЫЛКИ НА ВАШИ КНИГИ И КАНАЛ -->
-            <a href="https://www.litres.ru/" class="link-btn" target="_blank" rel="noopener noreferrer">Литрес: читать роман</a>
-            <a href="https://author.today/" class="link-btn" target="_blank" rel="noopener noreferrer">Author.Today: читать роман</a>
-            <a href="https://litnet.com/" class="link-btn" target="_blank" rel="noopener noreferrer">Литнет: читать роман</a>
-            <a href="https://t.me/your_channel" class="link-btn telegram" target="_blank" rel="noopener noreferrer">Мой Telegram-канал: блог о создании романа</a>
+            <a href="https://www.litres.ru/book/ledi-erciniya/dva-braka-erny-shtern-drugaya-istoriya-73818339/" class="link-btn" target="_blank" rel="noopener noreferrer">Читать на Литрес</a>
+            <a href="https://author.today/work/389538" class="link-btn" target="_blank" rel="noopener noreferrer">Читать на Author.Today</a>
+            <a href="https://litnet.com/ru/book/dva-braka-erny-shtern-drugaya-istoriya-b504278" class="link-btn" target="_blank" rel="noopener noreferrer">Читать на Литнет</a>
+            <a href="http://t.me/lady_ercinee" class="link-btn telegram" target="_blank" rel="noopener noreferrer">Мой telegram-канал о создании романа</a>
         </div>
     </div>
 </body>
